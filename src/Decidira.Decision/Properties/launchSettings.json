@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Decision": {
+      "commandName": "Project",
+      "applicationUrl": "http://localhost:5101"
+    }
+  }
+}

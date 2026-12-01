@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Gateway": {
+      "commandName": "Project",
+      "applicationUrl": "http://localhost:5100"
+    }
+  }
+}

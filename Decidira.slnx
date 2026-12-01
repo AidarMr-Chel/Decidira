@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Decidira.Analyzer/Decidira.Analyzer.csproj" />
+    <Project Path="src/Decidira.Collector/Decidira.Collector.csproj" />
+    <Project Path="src/Decidira.Decision/Decidira.Decision.csproj" />
+    <Project Path="src/Decidira.Gateway/Decidira.Gateway.csproj" />
+    <Project Path="src/Decidira.Notifier/Decidira.Notifier.csproj" />
+    <Project Path="src/Decidira.Preprocessor/Decidira.Preprocessor.csproj" />
+    <Project Path="src/Decidira.Shared/Decidira.Shared.csproj" />
+  </Folder>
+  <Folder Name="/tests/" />
+</Solution>
